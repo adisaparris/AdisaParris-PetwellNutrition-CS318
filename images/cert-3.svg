@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<circle cx="80" cy="80" r="66" fill="#FFFFFF" stroke="#A85A10" stroke-width="7"/>
+<circle cx="80" cy="80" r="54" fill="none" stroke="#A85A10" stroke-width="3" stroke-dasharray="5,5"/>
+<text x="80" y="76" font-family="Verdana" font-size="17" font-weight="bold" text-anchor="middle" fill="#A85A10">NO</text>
+<text x="80" y="98" font-family="Verdana" font-size="17" font-weight="bold" text-anchor="middle" fill="#A85A10">FILLERS</text>
+</svg>

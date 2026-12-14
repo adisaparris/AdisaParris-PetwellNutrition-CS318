@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PetWell Nutrition | Organic Pet Food in Austin, Texas</title>
+<meta name="description" content="Organic, human-grade food for cats and dogs, made in small batches in Austin, Texas. Every order feeds an animal at a partner shelter.">
+<link rel="icon" href="images/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+<meta name="theme-color" content="#A85A10">
+<link rel="stylesheet" href="style.css">
+<script src="scripts.js"></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header>
+    <div class="hd">
+        <a class="lock" href="index.html">
+            <img src="images/mark.png" alt="PetWell Nutrition corgi mark">
+            <span><b>PetWell</b><i>Nutrition</i></span>
+        </a>
+        <nav class="site-nav toggle-nav" aria-label="Main">
+            <a class="on" href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="products.html">Products</a>
+            <a href="shelters.html">Shelter Partners</a>
+            <a href="contact.html">Contact</a>
+            <a class="btn sm" href="products.html">Shop</a>
+        </nav>
+        <button class="burger toggle-nav-button" type="button" onclick="toggleNav()" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</header>
+
+<div class="overlay toggle-nav" onclick="toggleNav()"></div>
+
+<main id="main">
+
+    <section class="hero">
+        <div class="wrap">
+            <div>
+                <h1>Food you would be happy to eat yourself.</h1>
+                <p class="lead">Organic, nutritionally balanced meals for cats and dogs. Human-grade ingredients, no artificial additives, no fillers.</p>
+                <div class="cta">
+                    <a class="btn" href="products.html">Shop Dog Food</a>
+                    <a class="btn ghost" href="products.html">Shop Cat Food</a>
+                </div>
+            </div>
+            <img class="hero-photo" src="images/hero-dog.jpg" alt="A golden retriever sitting among autumn leaves">
+        </div>
+    </section>
+
+    <section class="sec tint">
+        <div class="wrap">
+            <div class="p3">
+                <div class="card flat">
+                    <div class="ic"><img src="images/icon-leaf-white.svg" alt=""></div>
+                    <h3>Certified Organic</h3>
+                    <p class="muted">Every ingredient is certified organic and traceable to the farm it came from.</p>
+                </div>
+                <div class="card flat">
+                    <div class="ic"><img src="images/icon-bowl-white.svg" alt=""></div>
+                    <h3>Human-Grade</h3>
+                    <p class="muted">Made in a kitchen held to the same standard as the food you eat.</p>
+                </div>
+                <div class="card flat">
+                    <div class="ic"><img src="images/icon-no-white.svg" alt=""></div>
+                    <h3>No Fillers</h3>
+                    <p class="muted">No corn, no wheat, no artificial colors, flavors or preservatives.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec">
+        <div class="wrap">
+            <p class="eyebrow">Best sellers</p>
+            <h2>Start with a favorite</h2>
+            <div class="grid3 stack">
+                <div class="prod">
+                    <img src="images/bag-chicken.jpg" alt="PetWell Chicken and Brown Rice dog food bag">
+                    <div class="meta">
+                        <h3>Chicken &amp; Brown Rice</h3>
+                        <p class="muted">Dog &middot; Adult</p>
+                        <p class="price">$48</p>
+                        <a class="btn sm" href="products.html">Add to cart</a>
+                    </div>
+                </div>
+                <div class="prod">
+                    <img src="images/bag-salmon.jpg" alt="PetWell Wild Salmon cat food bag">
+                    <div class="meta">
+                        <h3>Wild Salmon</h3>
+                        <p class="muted">Cat &middot; All ages</p>
+                        <p class="price">$42</p>
+                        <a class="btn sm" href="products.html">Add to cart</a>
+                    </div>
+                </div>
+                <div class="prod">
+                    <img src="images/bag-turkey.jpg" alt="PetWell Turkey and Sweet Potato dog food bag">
+                    <div class="meta">
+                        <h3>Turkey &amp; Sweet Potato</h3>
+                        <p class="muted">Dog &middot; Senior</p>
+                        <p class="price">$52</p>
+                        <a class="btn sm" href="products.html">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec tint">
+        <div class="wrap p2">
+            <img src="images/story.svg" alt="An illustration of fresh ingredients">
+            <div>
+                <p class="eyebrow">Our story</p>
+                <h2>We started in a kitchen in Austin</h2>
+                <p class="muted mt-sm">We could not find a food we were willing to give our own animals, so we made one. Every recipe is built from ingredients you could eat yourself, and the sourcing is on the label where you can check it.</p>
+                <p class="mt-md"><a class="btn ghost" href="about.html">Read our story</a></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec band">
+        <div class="wrap p2">
+            <div>
+                <p class="eyebrow on-pink">Shelter partners</p>
+                <h2>Every order feeds a rescue</h2>
+                <p class="mt-sm">A portion of every purchase goes to partner shelters across Texas as real meals, not a check.</p>
+                <p class="stat mt-md">184,920</p>
+                <p>meals donated to date</p>
+                <p class="mt-md"><a class="btn" href="shelters.html">See our partners</a></p>
+            </div>
+            <img class="donate" src="images/donate.png" alt="A cat and a dog above a donate badge">
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="wrap">
+        <div class="cols">
+            <div>
+                <img class="logo" src="images/logo-white.png" alt="PetWell Nutrition">
+                <p>Organic, human-grade food for cats and dogs. Made in Austin, Texas.</p>
+                <div class="social">
+                    <a href="https://www.facebook.com/"><img src="images/social-facebook.svg" alt="Facebook"></a>
+                    <a href="https://www.instagram.com/"><img src="images/social-instagram.svg" alt="Instagram"></a>
+                </div>
+            </div>
+            <div>
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="products.html">Dog Food</a></li>
+                    <li><a href="products.html">Cat Food</a></li>
+                    <li><a href="products.html">Bundles</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="shelters.html">Shelter Partners</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Get in touch</h4>
+                <p>(512) 555-0147</p>
+                <p>hello@petwellnutrition.com</p>
+                <p>1104 E 6th St, Austin, TX 78702</p>
+            </div>
+        </div>
+        <p class="fine">&copy; 2026 PetWell Nutrition. A portion of every order feeds animals at partner shelters.</p>
+    </div>
+</footer>
+
+</body>
+</html>

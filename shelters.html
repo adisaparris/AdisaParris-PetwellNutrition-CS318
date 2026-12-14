@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shelter Partners | PetWell Nutrition</title>
+<meta name="description" content="A portion of every PetWell order becomes real meals for animals at partner shelters across Texas.">
+<link rel="icon" href="images/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+<meta name="theme-color" content="#A85A10">
+<link rel="stylesheet" href="style.css">
+<script src="scripts.js"></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header>
+    <div class="hd">
+        <a class="lock" href="index.html">
+            <img src="images/mark.png" alt="PetWell Nutrition corgi mark">
+            <span><b>PetWell</b><i>Nutrition</i></span>
+        </a>
+        <nav class="site-nav toggle-nav" aria-label="Main">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="products.html">Products</a>
+            <a class="on" href="shelters.html">Shelter Partners</a>
+            <a href="contact.html">Contact</a>
+            <a class="btn sm" href="products.html">Shop</a>
+        </nav>
+        <button class="burger toggle-nav-button" type="button" onclick="toggleNav()" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</header>
+
+<div class="overlay toggle-nav" onclick="toggleNav()"></div>
+
+<main id="main">
+
+    <div class="pagehead">
+        <div class="wrap">
+            <p class="eyebrow">Giving back</p>
+            <h1>Shelter partners</h1>
+        </div>
+    </div>
+
+    <section class="sec band">
+        <div class="wrap p2">
+            <div>
+                <p class="stat">184,920</p>
+                <h2 class="mt-sm">meals donated to date</h2>
+                <p class="mt-sm"><span class="live"></span>Updated live. A portion of every order becomes real food for an animal waiting to be adopted.</p>
+            </div>
+            <img class="donate" src="images/donate.png" alt="A cat and a dog above a donate badge">
+        </div>
+    </section>
+
+    <section class="sec">
+        <div class="wrap">
+            <h2>How the program works</h2>
+            <div class="p3 stack">
+                <div class="card">
+                    <div class="ic"><img src="images/icon-paw-white.svg" alt=""></div>
+                    <h3>1. You buy</h3>
+                    <p class="muted">Every bag you order sets aside a share for the program automatically.</p>
+                </div>
+                <div class="card">
+                    <div class="ic"><img src="images/icon-heart-white.svg" alt=""></div>
+                    <h3>2. We match</h3>
+                    <p class="muted">We match that share and convert it into full meals, not cash.</p>
+                </div>
+                <div class="card">
+                    <div class="ic"><img src="images/icon-bowl-white.svg" alt=""></div>
+                    <h3>3. Shelters feed</h3>
+                    <p class="muted">Partner shelters receive a monthly delivery on a standing schedule.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec tint">
+        <div class="wrap">
+            <h2>Current partners</h2>
+            <div class="p4 stack">
+                <div class="partner">
+                    <div class="swatch"></div>
+                    <p>Barton Creek Pet Rescue</p>
+                </div>
+                <div class="partner">
+                    <div class="swatch"></div>
+                    <p>Colorado River Animal Haven</p>
+                </div>
+                <div class="partner">
+                    <div class="swatch"></div>
+                    <p>Hill Country Paws</p>
+                </div>
+                <div class="partner">
+                    <div class="swatch"></div>
+                    <p>Cedar Bend Animal Aid</p>
+                </div>
+                <div class="partner">
+                    <div class="swatch"></div>
+                    <p>Bluebonnet Cat Collective</p>
+                </div>
+                <div class="partner">
+                    <div class="swatch"></div>
+                    <p>Pecan Grove Rescue</p>
+                </div>
+                <div class="partner">
+                    <div class="swatch"></div>
+                    <p>Willow Creek Paws</p>
+                </div>
+                <div class="partner">
+                    <div class="swatch"></div>
+                    <p>Shoal Creek Pet Haven</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec">
+        <div class="wrap">
+            <div class="card pad">
+                <h2>Apply to become a partner</h2>
+                <p class="muted mt-sm">Registered shelters and rescues in Texas are welcome to apply. We review applications monthly.</p>
+                <form class="mt-md" action="#" method="post">
+                    <div class="p3">
+                        <div class="field">
+                            <label for="shelter-name">Shelter name</label>
+                            <input type="text" id="shelter-name" name="shelter-name" placeholder="Your shelter name" required>
+                        </div>
+                        <div class="field">
+                            <label for="shelter-email">Contact email</label>
+                            <input type="email" id="shelter-email" name="shelter-email" placeholder="you@shelter.org" required>
+                        </div>
+                        <div class="field">
+                            <label for="shelter-city">City / State</label>
+                            <input type="text" id="shelter-city" name="shelter-city" placeholder="Austin, TX" required>
+                        </div>
+                    </div>
+                    <button class="btn" type="submit">Submit application</button>
+                </form>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="wrap">
+        <div class="cols">
+            <div>
+                <img class="logo" src="images/logo-white.png" alt="PetWell Nutrition">
+                <p>Organic, human-grade food for cats and dogs. Made in Austin, Texas.</p>
+                <div class="social">
+                    <a href="https://www.facebook.com/"><img src="images/social-facebook.svg" alt="Facebook"></a>
+                    <a href="https://www.instagram.com/"><img src="images/social-instagram.svg" alt="Instagram"></a>
+                </div>
+            </div>
+            <div>
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="products.html">Dog Food</a></li>
+                    <li><a href="products.html">Cat Food</a></li>
+                    <li><a href="products.html">Bundles</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="shelters.html">Shelter Partners</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Get in touch</h4>
+                <p>(512) 555-0147</p>
+                <p>hello@petwellnutrition.com</p>
+                <p>1104 E 6th St, Austin, TX 78702</p>
+            </div>
+        </div>
+        <p class="fine">&copy; 2026 PetWell Nutrition. A portion of every order feeds animals at partner shelters.</p>
+    </div>
+</footer>
+
+</body>
+</html>
