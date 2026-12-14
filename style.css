@@ -75,6 +75,12 @@ h1{font-size:34px; font-weight:800;}
 h2{font-size:30px; font-weight:800; color:var(--deep);}
 h3{font-size:20px; font-weight:700;}
 h4{font-size:15px; font-weight:700;}
+.card.flat h2,
+.prod h2{
+    font-size:20px;
+    font-weight:700;
+    color:var(--ink);
+}
 a{color:var(--deep);}
 p{margin-bottom:0;}
 .muted{color:var(--muted);}
@@ -116,7 +122,7 @@ header{
     background:var(--white);
     border-bottom:1px solid var(--line);
     position:relative;
-    z-index:40;
+    z-index:60;
 }
 .hd{
     display:flex;
@@ -170,14 +176,14 @@ header{
 
 .site-nav{
     position:fixed;
-    top:0;
+    top:71px;
+    bottom:0;
     right:-100%;
     width:78%;
     max-width:300px;
-    height:100%;
     background:var(--white);
     border-left:1px solid var(--line);
-    padding:86px 26px 26px;
+    padding:26px;
     z-index:50;
     transition:right .3s ease;
 }
@@ -204,10 +210,10 @@ header{
 
 .overlay{
     position:fixed;
-    top:0;
+    top:71px;
+    bottom:0;
     left:0;
     width:100%;
-    height:100%;
     background:rgba(42,33,27,.45);
     opacity:0;
     visibility:hidden;
@@ -270,6 +276,7 @@ header{
 }
 .hero-photo{
     margin:26px auto 0;
+    width:100%;
     max-width:330px;
     border-radius:14px;
     box-shadow:0 14px 34px rgba(74,42,8,.22);
@@ -490,7 +497,12 @@ footer .logo{
     width:auto;
     margin-bottom:14px;
 }
-footer h4{color:var(--white); margin-bottom:8px;}
+footer h3{
+    font-size:15px;
+    font-weight:700;
+    color:var(--white);
+    margin-bottom:8px;
+}
 footer a,
 footer p{
     color:#F3DCC3;
